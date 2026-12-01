@@ -1,12 +1,6 @@
-# Virtual environment (too big, everyone creates their own)
 venv/
-
-# Secret passwords & API keys
+env/
 .env
-
-# Python compiled cache files
 __pycache__/
 *.pyc
-
-# Local SQLite database (if accidentally created)
 db.sqlite3
