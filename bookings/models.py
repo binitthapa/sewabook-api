@@ -67,7 +67,7 @@ class Payment(models.Model):
     updated_at = models.DateTimeField(auto_now=True)
 
     def __str__(self):
-        return f"payment for booking #{self.booking.id} - {self.status}"
+        return f"Payment for Booking #{self.booking.id} - {self.status}"
 
 
     
