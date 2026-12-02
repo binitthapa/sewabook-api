@@ -226,13 +226,13 @@ cd sewabook-api
 
 ### 2. Create and activate a virtual environment
 ```bash
-python -m venv venv
+python -m venv env
 
 # Windows
-venv\Scripts\activate
+env\Scripts\activate
 
 # macOS / Linux
-source venv/bin/activate
+source env/bin/activate
 ```
 
 ### 3. Install dependencies
