@@ -28,7 +28,7 @@ class RegisterSerializer(serializers.ModelSerializer):
     def validate_phone_number(self, value):
         if value in (None, ''):
             return None
-        if not value.isdigit or len(value)!=10:
+        if not value.isdigit() or len(value)!=10:
             raise serializers.ValidationError(
                 'Phone number must be exactly 10 digit'
             )
